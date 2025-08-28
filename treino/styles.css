@@ -1,0 +1,22 @@
+* {
+    
+}
+body {
+background-image:linear-gradient(to right, #ff00008a, #ffffff);
+
+}
+h1 {
+    font: italic bolder 4em sans-serif, arial;
+    text-shadow: 2px 2px 20px #610000;
+}
+h2 {
+    font: italic bold 2em sans-serif, arial;
+    text-shadow: 2px 2px 20px #610000;
+}
+p {
+    font: 1em arial;
+    text-shadow: 2px 2px 9px #610000;
+    text-align:justify;
+
+
+}

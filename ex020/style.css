@@ -1,0 +1,58 @@
+@charset "UTF-8";
+
+body{
+    margin:40px;
+    margin-top: 10px;
+    background-color: gray;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+span#facil{
+    text-decoration: underline;
+    color: rgb(9, 255, 0);
+    text-shadow:0px 0px 16px;
+}
+span#dificil {
+    text-decoration: underline;
+    color: red;
+    text-shadow:0px 0px 16px rgba(255, 0, 255, 0.692);
+}
+h1 {
+    color: rgb(0, 0, 0);
+    text-align: left;
+}
+h1#titulo2{
+    text-shadow: 0px 0px 10px white;
+}
+h1.gradienttext {
+    text-align: center;
+    color: rgb(255, 255, 255);
+    background-image:linear-gradient(blue, pink);
+}
+h2 {
+    color: rgb(0, 0, 0);
+    text-align: center;
+    text-shadow: 2px 2px 16px;
+}
+h2.basico {
+    text-decoration: underline;
+    color:rgb(6, 255, 6);
+    text-shadow: 1px 1px 12px white;
+}
+h2.intermediario {
+    text-decoration: underline;
+    color: rgb(255, 255, 57);
+    text-shadow: 2px 2px 10px white;
+}
+h2.avancado {
+    text-decoration: underline;
+    color: red;
+    text-shadow: 2px 2px 10px white;
+}
+p {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bolder;
+    text-align: justify;
+    text-indent: 20px;
+    font-size: 18px;
+}
